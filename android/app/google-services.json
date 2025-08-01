@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "63221673460",
+    "project_id": "react-native-flight-app",
+    "storage_bucket": "react-native-flight-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:63221673460:android:d9fbe7191b69f08a8c5da1",
+        "android_client_info": {
+          "package_name": "com.flightbookingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcpi-_CJOsoydHPbRYaMwQmomDIjobMOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+} 
